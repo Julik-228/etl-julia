@@ -1,0 +1,6 @@
+pandas
+requests
+sqlalchemy
+pyarrow
+typer[all]
+rich
